@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 416" width="900" height="624">
+<defs>
+ <linearGradient id="paper" x1=".1" y1="0" x2=".82" y2="1">
+   <stop stop-color="#fffdf8"/><stop offset=".32" stop-color="#f5e9df"/><stop offset=".62" stop-color="#faefe6"/><stop offset="1" stop-color="#e6ccc0"/>
+ </linearGradient>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".54" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+ <path id="edge" d="M0 0H600Q596 23 581 33Q579 50 562 57Q558 76 540 80Q535 99 515 102Q510 120 490 123Q485 143 465 144Q457 165 437 166Q430 185 410 186Q402 205 381 207Q373 226 352 227Q344 247 323 247Q315 264 300 266Q285 264 277 247Q256 247 248 227Q227 226 219 207Q198 205 190 186Q170 185 163 166Q143 165 135 144Q115 143 110 123Q90 120 85 102Q65 99 60 80Q42 76 38 57Q21 50 19 33Q4 23 0 0Z"/>
+ <clipPath id="clip"><use xlink:href="#edge"/></clipPath>
+ <path id="leaf" d="M0 0C-4-11-16-10-13-28C-2-23 4-17 0 0ZM0 0Q-4-16-10-22"/>
+ <g id="rose">
+   <path d="M0 1C-7-8 10-8 8 1Q4 12-8 7C-14 0-10-10-3-11Q11-17 15-6C22 4 9 15-1 16C-19 18-25-8-12-14Q-6-28 6-19Q19-21 20-9Q33 2 19 11Q16 24 5 22Q-5 31-13 19Q-27 19-25 6Q-34-5-21-11Q-19-24-8-21M-20 10Q-8 16-3 6M-16-11Q-4-8-6 1M5-18Q0-10 10-4M13 18Q6 11 15 4"/>
+ </g>
+ <g id="spray" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M297 219Q176 151 49 21M283 207Q246 204 231 170Q200 111 165 112Q125 114 124 74Q121 42 91 41M255 181Q239 128 202 119Q165 113 159 82Q152 54 131 51M295 214Q277 157 229 140Q195 128 191 103Q183 62 218 60Q243 59 241 82Q240 97 224 95Q211 95 216 82Q220 75 226 79M285 190Q276 151 254 129Q230 105 213 115Q206 123 213 129M116 86Q113 56 97 49Q62 30 56 16"/>
+  <use xlink:href="#rose" transform="translate(152 88) rotate(-20) scale(.96)"/>
+  <use xlink:href="#rose" transform="translate(251 153) scale(.68)"/>
+  <use xlink:href="#rose" transform="translate(87 45) scale(.55)"/>
+  <use xlink:href="#leaf" transform="translate(104 62) rotate(20)"/>
+  <use xlink:href="#leaf" transform="translate(127 81) rotate(128) scale(.85)"/>
+  <use xlink:href="#leaf" transform="translate(153 63) rotate(38) scale(1.1)"/>
+  <use xlink:href="#leaf" transform="translate(175 101) rotate(32) scale(.95)"/>
+  <use xlink:href="#leaf" transform="translate(204 121) rotate(-42)"/>
+  <use xlink:href="#leaf" transform="translate(213 135) rotate(142)"/>
+  <use xlink:href="#leaf" transform="translate(233 151) rotate(-24) scale(1.12)"/>
+  <use xlink:href="#leaf" transform="translate(263 153) rotate(53)"/>
+  <use xlink:href="#leaf" transform="translate(278 196) rotate(-28)"/>
+  <use xlink:href="#leaf" transform="translate(291 202) rotate(35) scale(1.05)"/>
+  <path d="M297 166C294 117 258 136 254 103S286 70 280 95C277 105 267 105 267 95M300 128Q273 87 300 48M300 140Q288 111 266 113Q275 126 288 126M301 86Q278 50 256 56Q259 77 281 71M246 116Q224 113 235 100Q253 99 246 116M156 47Q138 14 112 24Q110 42 132 36M182 74Q172 55 180 48Q198 59 182 74"/>
+  <path d="M37 16Q171 151 299 237" stroke-width="1.4"/>
+  <path d="M45 31Q163 153 295 239" stroke-dasharray=".3 7" stroke-width="3.2"/>
+ </g>
+ <g id="work"><use xlink:href="#spray"/><use xlink:href="#spray" transform="translate(600 0) scale(-1 1)"/></g>
+</defs>
+<use xlink:href="#edge" fill="url(#paper)"/>
+<g clip-path="url(#clip)">
+<rect width="600" height="270" filter="url(#grain)" opacity=".21" style="mix-blend-mode:multiply"/>
+<use xlink:href="#work" stroke="#b18a7b" stroke-width="3.1" opacity=".56" transform="translate(1.3 1.6)"/>
+<use xlink:href="#work" stroke="#fffdf6" stroke-width="2.9" opacity=".98" transform="translate(-.6 -.7)"/>
+<use xlink:href="#edge" fill="none" stroke="#fffefa" stroke-width="6" opacity=".95"/>
+</g>
+</svg>
