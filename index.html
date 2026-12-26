@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#240e18">
+  <meta name="description" content="يسرّنا أن تشاركونا فرحتنا يوم الثلاثاء 5 يناير 2027 في قاعة الأماكن للاحتفالات.">
+  <meta property="og:title" content="دعوة زفاف سعيد وجنى | 05 · 01 · 2027">
+  <meta property="og:description" content="قاعة الأماكن للاحتفالات، 5 يناير 2027. الاستقبال الساعة 8:30 مساءً.">
+  <meta property="og:image" content="ballroom-wide.png">
+  <title>دعوة زفاف سعيد وجنى | 05 · 01 · 2027</title>
+  <link rel="preload" href="vintage-roses.webp" as="image">
+  <link rel="preload" href="gold-seal.webp" as="image">
+  <link rel="preload" href="CormorantCaption.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="NotoNaskhArabic-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <style>
+    :root {
+      color-scheme: light;
+      --wine: #744052;
+      --wine-deep: #573240;
+      --rose: #b9657f;
+      --rose-light: #e5b7c2;
+      --paper: #fffdf9;
+      --paper-shade: #f5eee9;
+      --ink: #33282d;
+      --muted: #78666c;
+      --line: #dcbfc4;
+      font-family: "Noto Naskh Arabic", "Noto Serif Arabic", "Traditional Arabic", serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); }
+    a { color: inherit; }
+
+    @font-face{font-family:CormorantCaption;src:url('CormorantCaption.ttf') format('truetype');font-display:swap;font-style:normal;font-weight:400}
+    @font-face{font-family:IranNastaliq;src:url('IranNastaliq-v304-Regular.ttf') format('truetype');font-display:swap;font-style:normal;font-weight:400}
+    @font-face{font-family:Wisal;src:url('NotoNastaliqUrdu-Regular.ttf') format('truetype');font-display:swap}
+    @font-face{font-family:Naskh;src:url('NotoNaskhArabic-Regular.ttf') format('truetype');font-display:swap}
+    @font-face{font-family:Naskh;src:url('NotoNaskhArabic-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+    @font-face{font-family:Kufi;src:url('NotoKufiArabic-Regular.ttf') format('truetype');font-display:swap}
+    html{--nameface:IranNastaliq;--name-scale:1.36}
+    html[data-lettering=wisal]{--nameface:Wisal;--name-scale:1}
+    html[data-lettering=iran] .names{gap:.23em}
+    html[data-lettering=iran] .names bdi{font-weight:400;font-synthesis:none}
+    .names .wordmark{vertical-align:-.5625em;fill:currentColor;overflow:visible;pointer-events:none}
+    .names .wordmark-text{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+    html[data-lettering=iran] .cover-names{top:30%}
+    html[data-lettering=naskh]{--nameface:Naskh;--name-scale:1.17}
+    html[data-lettering=kufi]{--nameface:Kufi;--name-scale:.82}
+    body{font-family:Naskh,serif}
+    .cover {
+      --height: max(545px,100vh);
+      --height: max(545px,100svh);
+      --unit:calc(var(--height) / 100);
+      --size:34;
+      --mail:calc(min(2.08vw,var(--unit),12px) * var(--size));
+      --ink:#fff8ef;
+      --faint:#f5d5c6;
+      position:relative;
+      color:var(--ink);
+      isolation:isolate;
+      min-height:var(--height);
+      background:#1e0e14;
+      overflow:hidden;
+      text-align:center
+    }
+    .hall,.hall img,.cover::before{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+    .hall{z-index:-2}
+    .hall img{object-fit:fill;object-position:50% 0;filter:saturate(.86) brightness(1.085)}
+    .cover::before{content:"";z-index:-1;background:linear-gradient(to bottom,#2f071507,#1708101c 21%,#16081706 60%,#16051126)}
+    .cover[data-tone=blush]{--ink:#682f43;--faint:#844058;background:linear-gradient(116deg,#e7b8bd,#fff6f0 36%,#f5d6d5 72%,#dca9b2)}
+    .cover[data-tone=wine]{background:radial-gradient(ellipse at 50% 43%,#803f56 0,#542438 62%,#2c1119 100%)}
+    .cover:not([data-tone=hall]) .hall{display:none}
+    .cover:not([data-tone=hall])::before{inset:17px;width:auto;height:auto;border:1px solid currentColor;outline:1px solid currentColor;outline-offset:5px;opacity:.36;background:none}
+    .cover:not([data-tone=hall])::after{content:"";position:absolute;top:7%;left:50%;width:min(40vw,205px);aspect-ratio:600/416;transform:translateX(-50%);background:url(silk-flap.svg) top center/contain no-repeat;z-index:-1;opacity:.75;mix-blend-mode:soft-light;pointer-events:none}
+    .cover[data-tone=blush]::after{filter:contrast(1.6);opacity:.46;mix-blend-mode:multiply}
+    .cover[data-tone=blush] .caption{color:var(--ink);text-shadow:none}
+    .cover-inner{position:relative;display:block;height:var(--height);width:100%;animation:enter 1s ease-out both}
+    .names{display:flex;justify-content:center;align-items:baseline;gap:.28em;direction:rtl;white-space:nowrap;font-family:var(--nameface),Naskh,serif;font-weight:400;margin:0;line-height:2;overflow:visible}
+    .names i{font-size:.46em;color:var(--rose);line-height:0;align-self:center;flex:none}
+    .names i svg{width:1em;height:1em;display:block;fill:currentColor}
+    .names.inscription{align-items:center}
+    .inscription .wordmark{display:block}
+    html[data-lettering=iran] .cover-names.inscription{top:32.15%;font-size:min(16.8vw,calc(9.72 * var(--unit)),118px)}
+    .cover-names.inscription i{color:#efcba5}
+    .cover-names.inscription + .cover-date{top:41.6%}
+    .cover-names,.cover-date{position:absolute;left:50%;transform:translate(-50%,-50%);transition:opacity .32s,transform .6s}
+    .cover-names{font-size:calc(min(11.6vw,5.9 * var(--unit),73px) * var(--name-scale));top:29%;text-shadow:0 2px 12px #21070f40}
+    .cover-names i{color:var(--faint)}
+    .cover-date{top:38%;font:normal clamp(15px,calc(2.17 * var(--unit)),24px)/1 Georgia,"Times New Roman",serif;letter-spacing:.2em;color:var(--faint);white-space:nowrap;padding-left:.2em}
+    .cover-date span{letter-spacing:0;margin-inline:.1em}
+    .open-invite{position:absolute;top:45%;height:45%;width:min(94%,max(260px,calc(42 * var(--unit))));left:50%;transform:translateX(-50%);display:flex;align-items:center;flex-direction:column;color:inherit;text-decoration:none;cursor:pointer;outline-offset:6px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+    .stationery{display:block;flex:none;position:relative;width:var(--mail);aspect-ratio:1460/1030;filter:drop-shadow(1px 9px 10px #14030552);transition:transform .5s}
+    .rear,.stationery svg{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+    .rear{perspective:1150px;transition:transform 1s cubic-bezier(.25,.85,.4,1)}
+    .lid{transform-origin:2.74% 32.52%;transform:rotateZ(-15deg) rotateX(0deg) rotateZ(15deg);transition:transform .92s cubic-bezier(.45,.02,.25,1) .1s;transform-box:border-box}
+    .lining{opacity:0;transition:opacity .1s .1s}
+    .wax-seal{filter:drop-shadow(-4px 9px 7px #44200688) drop-shadow(1px 3px 2px #46260877);transition:opacity .13s}
+    .caption{
+      font:400 clamp(18px,min(5.75vw,calc(2.8 * var(--unit))),30px)/1.28 CormorantCaption,Georgia,serif;
+      font-variant-caps:small-caps;
+      color:#f1d3aa;
+      letter-spacing:.115em;
+      padding-left:.115em;
+      word-spacing:.1em;
+      margin-top:clamp(15px,calc(2.75 * var(--unit)),34px);
+      white-space:nowrap;
+      text-shadow:0 2px 5px #1f080f80;
+      transition:opacity .3s
+    }
+    @media (hover:hover){.open-invite:hover .stationery{transform:translateY(-4px)}}
+    .opening .cover-names,.opening .cover-date{opacity:0;transform:translate(-50%,-80%)}
+    .opening .lining{opacity:1}
+    .opening .lid{transform:rotateZ(-15deg) rotateX(169deg) rotateZ(15deg)}
+    .opening .rear{transform:translateY(13%) rotate(15deg) scale(1.18)}
+    .opening .caption{opacity:0}
+    .opening .wax-seal{opacity:0;transition-delay:.39s}
+    .cover.resetting *{transition:none!important}
+
+    #studio{position:fixed;bottom:max(12px,env(safe-area-inset-bottom));right:12px;width:min(354px,calc(100vw - 24px));z-index:30;color:#482336;text-align:right;pointer-events:none;max-height:92dvh;overflow:auto;font-family:Naskh,serif}
+    #studio form,#studio button{pointer-events:auto}
+    #studio button,#studio input,#studio select{color:inherit;font:inherit;font-size:16px;line-height:1.5;border:1px solid #ddc6c2;border-radius:8px;background:#fff;width:100%;min-height:41px;padding:6px 10px}
+    #studio input,#studio select{margin-top:2px}
+    #studio .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+    #studio label{font-size:15px;min-width:0;font-weight:700}
+    #studio input,#studio select{font-weight:400}
+    #studio .sizing{display:flex;justify-content:space-between;align-items:center}
+    #studio #size{display:block;min-height:24px;cursor:pointer;margin:0 0 10px;padding:0;accent-color:#823d54}
+    #studio #howBig{font:normal 14px Georgia,serif;direction:ltr}
+    #studio #copy{color:white;background:#6e3046;border-color:#6e3046;font-weight:700}
+    #studio #editToggle{display:block;width:auto;background:#fff7f2;padding-inline:17px;border-radius:24px;margin:0 0 7px auto;box-shadow:0 2px 12px #30101521}
+    #studio #status:not(:empty){margin-top:7px;text-align:center}
+    #studio form{box-shadow:0 5px 28px #12040a42;border-radius:15px;background:#fff8f4;padding:12px 16px 16px}
+    #studio button,#studio select{cursor:pointer}
+    #studio input:focus,#studio button:focus-visible,#studio select:focus{outline:2px solid #bf6886;outline-offset:1px}
+    #studio #manual{font-family:system-ui,sans-serif}
+    @media (max-width:940px){#studio{right:50%;transform:translateX(50%);width:min(380px,calc(100vw - 20px))}
+      #studio #editToggle{min-height:36px;padding-block:4px;font-size:15px;margin-bottom:5px}
+      #studio .pair{margin-bottom:7px}
+      #studio form{padding:10px 13px 12px}
+    }
+    @keyframes enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+      .cover * { transition-delay: 0s !important; }
+    }
+  </style>
+  <link href="details.css?v=12" rel="stylesheet">
+</head>
+<body>
+  <header class="cover" id="top" data-tone="hall">
+    <picture class="hall" aria-hidden="true">
+      <source media="(min-aspect-ratio: 1/1)" srcset="ballroom-wide.png">
+      <img fetchpriority="high" src="ballroom.png" alt="">
+    </picture>
+    <div class="cover-inner">
+      <h1 class="names cover-names" data-duo><bdi>ســـعيد</bdi><i><span class="wordmark-text">&amp;</span><svg viewBox="0 0 1000 1000" aria-hidden="true" focusable="false"><use href="#ampersand"/></svg></i><bdi>جـــنى</bdi></h1>
+      <time class="cover-date" datetime="2027-01-05" dir="ltr">05 <span>·</span> 01 <span>·</span> 2027</time>
+      <a class="open-invite" href="#details" id="openInvite" aria-label="افتح دعوة الزواج" aria-controls="details">
+        <span class="stationery" aria-hidden="true">
+          <span class="rear">
+            <svg class="back" viewBox="0 0 1460 1030">
+              <defs>
+                <linearGradient id="lining" x2=".26" y2="1">
+                  <stop stop-color="#ac8050"/><stop offset=".45" stop-color="#765131"/><stop offset="1" stop-color="#cbac77"/>
+                </linearGradient>
+                <clipPath id="paperBase">
+                  <path d="M221 1013L284 673L383 648L465 679L712 713L900 708L1157 761L238 1019Z"/>
+                </clipPath>
+                <clipPath id="original">
+                  <path d="M0 0H1460V784L1073 784L331 686Q304 681 299 704L256 1028H0Z"/>
+                </clipPath>
+              </defs>
+              <g clip-path="url(#paperBase)">
+                <image href="rose-envelope.png" width="1536" height="1024" transform="matrix(.92712 -.01058 .00395 1.10235 31.09 -96.285)" style="filter:saturate(.68) brightness(1.035)"/>
+              </g>
+              <image href="vintage-roses.webp" width="1529" height="1600" clip-path="url(#original)"/>
+              <path class="lining" fill="url(#lining)" d="M42 337L1234 16C1256 93 1180 207 1033 426L842 686Q800 762 739 735L435 588C235 500 67 437 42 337Z"/>
+            </svg>
+            <svg class="lid" viewBox="0 0 1460 1030">
+              <defs>
+                <clipPath id="fold">
+                  <path d="M36 333L1239 9C1256 94 1180 208 1033 426L842 686Q800 762 739 735L435 588C235 500 67 437 36 333Z"/>
+                </clipPath>
+              </defs>
+              <image href="vintage-roses.webp" width="1529" height="1600" clip-path="url(#fold)"/>
+              <image class="wax-seal" href="gold-seal.webp" x="644" y="547" width="248" height="273.28" transform="rotate(-15 768 683.64)"/>
+            </svg>
+          </span>
+        </span>
+        <span class="caption" lang="en" dir="ltr">Invitation</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="details" id="details" tabindex="-1" aria-label="تفاصيل حفل الزواج">
+    <picture class="details-photo" aria-hidden="true">
+      <source media="(min-aspect-ratio: 1/1)" srcset="orchids-wide.webp">
+      <img src="orchids.webp" alt="" decoding="async">
+    </picture>
+    <div class="details-inner" id="invitation">
+      <h2 class="details-title" lang="en" dir="ltr">
+        <img src="the-details.svg" alt="The Details" width="674" height="140">
+      </h2>
+      <ol class="timeline" role="list">
+        <li class="event">
+          <div class="event-copy"><span>قاعة الأماكن</span> <span>للاحتفالات</span></div>
+          <svg class="event-mark pin" viewBox="0 0 80 96" aria-hidden="true">
+            <path d="M40 70C32 59 13 40 13 29a27 27 0 1 1 54 0C67 42 48 60 40 70Z"/>
+            <circle cx="40" cy="29" r="10.5"/>
+            <path d="M22 63C-6 69-3 91 40 91s46-22 18-28M29 71c-15 3-12 11 11 11s26-8 11-11"/>
+          </svg>
+        </li>
+        <li class="event">
+          <div class="event-copy">
+            <div class="date-pair" dir="ltr">
+              <time datetime="2027-01-05" aria-label="5 يناير 2027 ميلادي">05/01/2027</time>
+              <span aria-label="27 رجب 1448 هجري">27/07/1448</span>
+            </div>
+          </div>
+          <svg class="event-mark calendar" viewBox="0 0 96 86" aria-hidden="true">
+            <defs><path id="binding" d="M0 16C-4 16-5 3 1 3c5 0 6 5 6 8M-2 16a2 2 0 1 0 4 0 2 2 0 1 0-4 0Z"/></defs>
+            <path d="M12 11H78Q81 11 81 15L91 72Q56 81 22 76Q18 75 18 71L10 15Q10 12 12 11ZM11 12L3 75Q3 78 8 78L76 82Q80 82 80 75M7 77 13 32M15 46L11 77M14 76 16 60M13 26H83"/>
+            <use href="#binding" x="22"/><use href="#binding" x="38"/><use href="#binding" x="54"/><use href="#binding" x="70"/>
+            <g stroke-width="1.12" transform="matrix(1 0 .15 1 20 33)">
+              <path d="M0 0H57V35H0ZM0 9H57M0 18H57M0 27H57M9.5 0V35M19 0V35M28.5 0V35M38 0V35M47.5 0V35"/>
+              <path stroke="none" fill="currentColor" d="M33 8C25 3 32 .5 33 3 35 0 41 3 33 8Z"/>
+            </g>
+          </svg>
+        </li>
+        <li class="event">
+          <div class="event-copy">
+            <span>الاستقبال</span>
+            <time datetime="2027-01-05T20:30" dir="ltr" aria-label="الساعة الثامنة والنصف مساءً">8:30 pm</time>
+          </div>
+          <svg class="event-mark wedding-arch" viewBox="0 0 108 108" aria-hidden="true" stroke-width="1.35">
+            <defs>
+              <g id="rose" stroke-width="1.4">
+                <path d="M0-5C3-8 6-5 5-2C9-1 8 4 4 4C4 8-1 8-2 5C-6 7-9 3-6 0C-9-3-6-7-3-5Q-2-8 0-5Z"/>
+                <path d="M-3 0C-4 4 4 5 4 0C3-5-4-3-2 0C-1 2 2 1 1-1"/>
+              </g>
+              <g id="arch-side">
+                <path d="M16 97V51M24 97V51M20 95V53M11 48H29L26 51H14ZM14 96H26L28 100H12ZM10 100H30V103H10ZM8 104H32"/>
+                <path d="M14 46A40 40 0 0 1 54 6M26 46A28 28 0 0 1 54 18M12 45H28M11 47H29M22 42Q24 21 47 14" />
+                <g stroke-width="1.15">
+                  <path d="M17 33Q6 30 6 23Q16 25 17 33M22 24Q15 17 19 10Q24 14 22 24M35 12Q34 5 40 2Q42 8 35 12M31 18Q25 12 27 6Q31 9 31 18M13 42Q5 41 3 34Q9 34 13 42M23 36Q25 30 31 31Q29 35 23 36M38 18Q40 26 35 27Q33 22 38 18M47 16Q45 21 49 23Q51 19 47 16"/>
+                  <path d="M25 53C5 62 5 64 23 72S35 85 15 92M14 58Q10 54 8 56Q9 60 14 58M13 66Q8 63 6 66Q10 69 13 66M26 73Q26 67 31 66Q32 71 26 73M27 84Q32 84 33 88Q30 89 27 84M14 92Q9 91 9 87Q14 87 14 92"/>
+                </g>
+                <use href="#rose" transform="translate(18 36) scale(.65)"/>
+                <use href="#rose" transform="translate(24 26) scale(.82)"/>
+                <use href="#rose" transform="translate(32 18) scale(.65)"/>
+                <use href="#rose" transform="translate(43 11) scale(.86)"/>
+                <use href="#rose" transform="translate(14 62) scale(.56)"/>
+                <use href="#rose" transform="translate(26 79) scale(.59)"/>
+              </g>
+            </defs>
+            <use href="#arch-side"/><use href="#arch-side" transform="translate(108) scale(-1 1)"/>
+            <use href="#rose" transform="translate(54 10) scale(1.08)"/>
+          </svg>
+        </li>
+        <li class="event">
+          <div class="event-copy notice">نستأمنكم على خصوصية عروستنا بعدم التصوير، ويُمنع اصطحاب الأطفال</div>
+          <svg class="event-mark etiquette" viewBox="0 0 152 80" aria-hidden="true">
+            <circle cx="40" cy="40" r="36"/><circle cx="112" cy="40" r="36"/>
+            <rect x="27" y="17" width="26" height="46" rx="4"/>
+            <path d="M36 57H44M15 14 65 66M87 14 137 66"/>
+            <path d="M96 37H128C128 47 119 51 112 51S96 47 96 37ZM96 37L91 27H85M111 34V18Q128 18 128 34H111ZM104 50L120 56M120 50L104 56"/>
+            <circle cx="104" cy="59" r="4.4"/><circle cx="120" cy="59" r="4.4"/>
+          </svg>
+        </li>
+      </ol>
+    </div>
+  </main>
+
+  <aside id="studio" aria-label="تعديل الغلاف" hidden>
+    <button id="editToggle" type="button" aria-expanded="true" aria-controls="edit">معاينة الغلاف</button>
+    <form id="edit">
+      <div class="pair">
+        <label>اسم العريس<input id="groom" dir="auto" maxlength="30" value="ســـعيد" autocomplete="off" required></label>
+        <label>اسم العروس<input id="bride" dir="auto" maxlength="30" value="جـــنى" autocomplete="off" required></label>
+      </div>
+      <div class="pair">
+        <label>الغلاف<select id="scene"><option value="hall">القاعة والثريّا</option><option value="blush">وردي فاتح</option><option value="wine">وردي داكن</option></select></label>
+        <label>خط الأسماء<select id="face"><option value="iran">IranNastaliq</option><option value="wisal">نستعليق</option><option value="naskh">نسخ</option><option value="kufi">كوفي</option></select></label>
+      </div>
+      <label class="sizing" for="size">حجم الظرف <output id="howBig" for="size">100%</output></label>
+      <input type="range" dir="ltr" min="15" max="40" step="1" id="size" value="34">
+      <button type="submit" id="copy">نسخ رابط الضيوف</button>
+      <div role="status" id="status"></div>
+      <input id="manual" aria-label="رابط الضيوف" dir="ltr" readonly hidden>
+    </form>
+  </aside>
+  <!-- The same three-kashida ligatures from IranNastaliq on every screen. -->
+  <template id="lettering-jana">
+    <svg class="wordmark" aria-hidden="true" focusable="false" width="2.1875em" height="1.5em" viewBox="0 -1920 4480 3072">
+      <g transform="translate(0 510) scale(0.946)"><path d="M332 -774Q288 -680 244 -584Q199 -487 170 -399Q114 -231 114 -124Q114 -106 116 -90Q125 29 210 99Q296 169 455 169Q587 169 710 113Q802 72 873 12Q944 -48 982 -112Q1021 -176 1021 -220Q1022 -240 1002 -254Q981 -268 952 -278Q923 -288 892 -296Q861 -304 842 -312Q796 -329 768 -362Q739 -396 740 -463Q740 -543 793 -652Q803 -665 814 -671Q825 -677 834 -676Q844 -675 852 -669Q859 -663 862 -652Q859 -637 882 -622Q904 -607 966 -585Q1027 -563 1042 -551Q1091 -518 1091 -429Q1091 -295 1038 -122Q986 52 893 180Q854 239 797 297Q740 355 673 394Q544 483 376 483Q185 480 86 358Q41 296 24 226Q7 157 7 94Q10 -20 37 -135Q64 -250 106 -362Q148 -474 202 -581Q255 -688 311 -786Q320 -801 321 -803Q331 -819 339 -819Q340 -819 342 -818H343Q345 -816 345 -812Q345 -810 344 -806Q341 -797 332 -774Z"/><path d="M793 -652Q819 -700 856 -748Q894 -795 938 -839Q982 -883 1029 -922Q1076 -961 1120 -991Q1163 -1021 1200 -1041Q1238 -1061 1264 -1068Q1302 -1079 1332 -1079Q1347 -1079 1360 -1076Q1372 -1076 1468 -1050Q1564 -1023 1686 -1010Q1785 -999 1942 -999Q1978 -999 2017 -1000Q2015 -880 1983 -800Q1951 -719 1885 -679Q1772 -678 1650 -684Q1528 -691 1418 -723Q1308 -755 1244 -808Q1223 -835 1189 -840Q1179 -841 1169 -841Q1143 -841 1114 -834Q1073 -823 1032 -800Q990 -778 954 -752Q919 -726 894 -699Q869 -672 862 -652Q842 -645 828 -644Q813 -644 793 -652ZM1649 -2010Q1652 -1999 1652 -1987Q1652 -1971 1647 -1954Q1638 -1923 1617 -1891Q1600 -1865 1583 -1842Q1566 -1819 1543 -1798Q1517 -1771 1503 -1770Q1489 -1770 1481 -1777Q1470 -1787 1452 -1804Q1433 -1820 1413 -1837Q1393 -1854 1374 -1869Q1354 -1884 1341 -1892Q1336 -1896 1335 -1900Q1334 -1904 1341 -1914L1493 -2146Q1501 -2157 1505 -2156Q1509 -2155 1524 -2147Q1543 -2135 1563 -2122Q1583 -2108 1600 -2092Q1617 -2075 1630 -2054Q1643 -2034 1649 -2010Z"/><path d="M4024 -22Q4027 -11 4027 1Q4027 17 4022 34Q4013 65 3992 97Q3975 123 3958 146Q3941 169 3918 190Q3892 217 3878 218Q3864 218 3856 211Q3845 201 3826 184Q3808 168 3788 151Q3768 134 3748 119Q3729 104 3716 96Q3711 92 3710 88Q3709 84 3716 74L3868 -158Q3876 -169 3880 -168Q3884 -167 3899 -159Q3918 -147 3938 -134Q3958 -120 3975 -104Q3992 -87 4005 -66Q4018 -46 4024 -22ZM2017 -1000Q2051 -999 2084 -999Q2377 -999 2668 -1046Q2992 -1098 3300 -1200Q3609 -1303 3895 -1453Q4181 -1603 4430 -1792Q4413 -1798 4383 -1809Q4353 -1820 4320 -1832Q4287 -1843 4257 -1852Q4227 -1861 4209 -1864Q4193 -1867 4173 -1870Q4163 -1871 4151 -1871Q4140 -1871 4128 -1870Q4104 -1867 4077 -1856Q4050 -1845 4021 -1821Q4019 -1819 4014 -1815Q4009 -1811 4004 -1806Q3998 -1801 3993 -1797Q3988 -1792 3985 -1790Q3973 -1781 3967 -1781Q3964 -1781 3962 -1783Q3960 -1785 3960 -1788Q3960 -1795 3968 -1807Q3999 -1847 4030 -1882Q4060 -1918 4096 -1942Q4132 -1966 4177 -1976Q4196 -1980 4217 -1980Q4246 -1980 4280 -1973Q4311 -1967 4343 -1958Q4374 -1949 4408 -1940Q4441 -1931 4477 -1923Q4513 -1915 4553 -1909Q4573 -1907 4592 -1907Q4614 -1907 4633 -1910Q4667 -1916 4693 -1924Q4700 -1926 4705 -1926Q4712 -1926 4717 -1923Q4726 -1916 4724 -1903Q4721 -1889 4712 -1869Q4702 -1849 4688 -1830Q4675 -1811 4660 -1796Q4645 -1781 4632 -1777Q4580 -1744 4530 -1709Q4481 -1674 4424 -1630Q4367 -1587 4297 -1532Q4227 -1477 4134 -1405Q3888 -1218 3612 -1078Q3335 -938 3046 -846Q2756 -754 2462 -712Q2219 -676 1983 -676Q1934 -676 1885 -678Q1904 -729 1914 -781Q1924 -832 1935 -876Q1946 -921 1964 -954Q1982 -987 2017 -1000Z"/></g>
+    </svg>
+  </template>
+  <!-- The medial ain has a wider counter so it stays clear at phone sizes. -->
+  <template id="lettering-saeed">
+    <svg class="wordmark" aria-hidden="true" focusable="false" width="2.16650390625em" height="1.5em" viewBox="0 -1920 4437 3072">
+      <path d="M301 -105Q228 -13 144 11Q53 33 -53 51Q-73 52 -84 48Q-87 47 -87 45Q-87 38 -64 22Q58 -50 156 -120Q255 -191 318 -270Q381 -350 434 -458Q487 -566 530 -660Q539 -676 550 -676Q552 -676 555 -675Q563 -672 563 -661Q563 -652 557 -638Q517 -543 513 -484V-481Q504 -454 501 -447Q465 -366 426 -294Q342 -153 301 -105Z"/><path d="M378 -214Q381 -350 513 -484V-481Q513 -440 532 -410Q551 -379 580 -359Q610 -339 646 -330Q683 -320 717 -320Q771 -320 810 -332Q850 -343 880 -360Q910 -377 933 -397Q956 -417 978 -435Q999 -453 1022 -465Q1044 -477 1074 -479Q1091 -429 1088 -381Q1085 -333 1074 -283Q1050 -292 1027 -296Q1022 -297 1016 -297Q998 -297 979 -289Q953 -278 924 -249Q894 -220 857 -165Q841 -145 818 -116Q794 -86 760 -60Q726 -33 682 -14Q638 4 582 1Q525 -2 488 -23Q451 -44 428 -75Q406 -106 394 -143Q383 -180 378 -214ZM888 791Q892 804 892 818Q892 834 887 850Q878 880 855 912Q838 938 819 961Q800 984 777 1004Q763 1018 752 1024Q742 1030 734 1032Q726 1033 720 1031Q715 1029 711 1026Q673 998 637 969Q601 940 557 915Q552 908 552 905Q552 901 557 893L722 657Q729 648 736 648Q744 649 752 654Q774 666 796 680Q817 694 836 710Q855 727 868 747Q882 767 888 791ZM558 809Q562 824 562 838Q562 853 558 868Q549 898 526 930Q508 956 489 979Q470 1002 447 1022Q433 1036 422 1042Q412 1048 404 1050Q396 1051 390 1049Q385 1047 381 1044Q344 1016 307 987Q271 958 228 933Q223 926 222 922Q222 919 228 911L392 675Q400 666 407 666Q414 667 422 672Q444 684 466 698Q488 712 506 729Q525 746 538 766Q552 785 558 809Z"/><path fill-rule="evenodd" d="M4379 -1823Q4393 -1825 4401 -1813Q4404 -1809 4404 -1804Q4404 -1793 4392 -1777Q4369 -1739 4349 -1704Q4329 -1669 4306 -1634Q4295 -1611 4282 -1598Q4269 -1585 4255 -1578Q4241 -1570 4226 -1566Q4210 -1561 4194 -1557Q4148 -1544 4104 -1522Q4061 -1499 4023 -1475Q3973 -1443 3924 -1410Q3874 -1376 3820 -1341Q3713 -1270 3598 -1195Q3482 -1120 3356 -1046Q3231 -971 3095 -900Q2959 -828 2812 -764Q2665 -701 2510 -648Q2354 -596 2183 -554Q2012 -512 1828 -492Q1616 -469 1411 -560Q1323 -490 1218 -368Q1131 -297 1113 -290Q1095 -282 1074 -282Q1058 -332 1054 -380Q1051 -429 1074 -479Q1178 -488 1245 -620C1209 -687 1150 -764 1020 -754Q975 -751 994 -788C1087 -959 1266 -1105 1516 -1105C1702 -1105 1771 -1020 1732 -920Q1691 -813 1545 -690C1722 -729 1876 -796 2099 -832Q2352 -873 2594 -950Q2835 -1026 3066 -1133Q3298 -1240 3522 -1368Q3664 -1449 3804 -1529Q3944 -1609 4087 -1689Q4120 -1707 4157 -1727Q4194 -1747 4232 -1765Q4269 -1783 4306 -1798Q4344 -1814 4379 -1823ZM1160 -836Q1299 -779 1378 -661Q1505 -750 1607 -911C1518 -955 1309 -925 1160 -836Z"/>
+    </svg>
+  </template>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute" focusable="false">
+    <defs><path id="ampersand" d="M351 979Q266 979 200 945Q134 911 89 853Q45 794 28 720Q12 647 28 569Q45 492 93 432Q141 373 206 339Q271 305 337 305Q372 305 404 316Q436 326 461 353L384 424Q361 374 327 359Q293 343 265 343Q227 343 195 368Q163 393 140 434Q117 475 105 524Q90 612 109 685Q128 759 171 812Q214 866 273 895Q333 924 398 924Q487 924 557 879Q628 833 671 745Q714 657 720 525L744 534Q733 682 680 782Q627 882 542 930Q457 979 351 979ZM81 687 67 672Q117 631 178 583Q240 535 303 484Q367 432 420 380Q473 328 505 277Q538 226 538 179Q538 151 530 136Q522 121 511 113Q500 104 491 94Q483 85 483 66Q483 45 495 33Q508 21 528 21Q559 21 579 49Q598 76 598 123Q598 183 564 245Q529 306 472 365Q415 424 346 480Q278 537 208 588Q139 640 81 687ZM471 638Q456 638 444 629Q433 619 433 593Q433 555 456 522Q480 489 517 468Q555 448 594 448Q632 448 672 464Q712 480 752 502Q792 524 829 540Q866 557 897 557Q916 557 928 549Q939 541 939 530Q939 517 931 506Q923 496 916 484Q908 473 908 458Q908 441 917 433Q926 425 945 425Q959 425 969 434Q980 442 980 469Q980 504 961 537Q942 571 910 592Q878 613 840 613Q805 613 765 596Q724 579 683 557Q641 534 601 516Q562 499 526 499Q505 499 494 508Q483 517 483 528Q483 542 488 554Q494 566 500 578Q505 590 505 605Q505 614 498 626Q491 638 471 638Z"/></defs>
+  </svg>
+  <script>
+    const byId = id => document.getElementById(id);
+    const front = byId('top');
+    const opener = byId('openInvite');
+    const invitation = byId('details');
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const studio = byId('studio');
+    const edit = byId('edit');
+    const fields = ['groom','bride','scene','face','size'].map(byId);
+    const [groom,bride,scene,face,size] = fields;
+    const initial = ['ســـعيد','جـــنى','hall','iran','34'];
+    const params = new URLSearchParams(location.hash.slice(1));
+    const designer = params.has('design');
+    function clean(s,defaultName){
+      return s.replace(/[\u0000-\u001f\u007f\u202a-\u202e\u2066-\u2069]/g,'').trim().slice(0,30) || defaultName;
+    }
+    fields.forEach((el,i) => {
+      const v = params.get(el.id);
+      if (v) el.value = clean(v,initial[i]);
+      if (!el.value) el.value = initial[i];
+    });
+    function getData(){
+      return {groom: clean(groom.value,initial[0]),bride:clean(bride.value,initial[1]),scene:scene.value,face:face.value,size:size.value};
+    }
+    function currentUrl(forEditor){
+      const url = new URL(location.pathname,location.origin);
+      url.searchParams.set("v","12");
+      const data = getData();
+      const p = new URLSearchParams();
+      if(forEditor) p.append('design','1');
+      fields.forEach((f,i) => {if(data[f.id]!==initial[i]) p.set(f.id,data[f.id])});
+      url.hash=p.toString();
+      return url.href;
+    }
+    function fitNames(){
+      document.querySelectorAll('[data-duo]').forEach(el=>{
+        el.style.fontSize='';
+        const parent = el.parentElement;
+        const style = getComputedStyle(parent);
+        const room = parent.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);
+        const bound = el.classList.contains('cover-names') ? Math.min(front.clientWidth*.9,650) : room*.94;
+        const base = parseFloat(getComputedStyle(el).fontSize);
+        el.style.width='max-content';
+        let natural = el.offsetWidth;
+        if(natural > bound && bound>0) el.style.fontSize= Math.floor(base*bound/natural*10)/10+'px';
+      });
+    }
+    function renderName(el, name, typeface){
+      const art = typeface === 'iran' && (name === 'جـــنى' ? 'jana' : name === 'ســـعيد' ? 'saeed' : '');
+      if(!art){
+        el.textContent=name;
+        return;
+      }
+      const label=document.createElement('span');
+      label.className='wordmark-text';
+      label.textContent=name;
+      el.replaceChildren(label,byId('lettering-'+art).content.cloneNode(true));
+    }
+    function refresh(){
+      const data=getData();
+      document.documentElement.dataset.lettering = data.face;
+      front.dataset.tone=data.scene;
+      front.style.setProperty('--size',data.size);
+      byId('howBig').textContent=Math.round(Number(data.size)/Number(initial[4])*100)+'%';
+      document.querySelectorAll('[data-duo]').forEach(el=>{
+        el.classList.toggle('inscription',data.face==='iran' && data.groom===initial[0] && data.bride===initial[1]);
+        renderName(el.firstElementChild,data.groom,data.face);
+        renderName(el.lastElementChild,data.bride,data.face);
+      });
+      document.title=('دعوة زفاف '+data.groom+' & '+data.bride).replace(/ـ/g,'');
+      opener.setAttribute('aria-label','افتح '+document.title);
+      fitNames();
+    }
+    refresh();
+    if(document.fonts) document.fonts.ready.then(fitNames);
+    window.addEventListener('resize',fitNames);
+    if(designer){
+      studio.hidden=false;
+      const toggle=byId('editToggle');
+      const manual=byId('manual');
+      const status=byId('status');
+      function showPanel(visible){
+        edit.hidden=!visible;
+        toggle.setAttribute('aria-expanded',String(visible));
+        toggle.textContent=visible ? 'معاينة الغلاف' : 'تعديل الغلاف';
+      }
+      showPanel(!params.has('preview'));
+      toggle.addEventListener('click',()=>{
+        if(edit.hidden && window.scrollY>60) window.scrollTo({top:0,behavior:reduced.matches?'instant':'smooth'});
+        showPanel(edit.hidden);
+      });
+      opener.addEventListener('click',()=>showPanel(false));
+      edit.addEventListener('input',()=>{
+        status.textContent='';
+        manual.hidden=true;
+        refresh();
+        if(document.fonts) document.fonts.ready.then(fitNames);
+        clearTimeout(edit.saveDraft);
+        edit.saveDraft=setTimeout(()=>history.replaceState(null,'',currentUrl(true)),300);
+      });
+      edit.addEventListener('submit',async ev=>{
+        ev.preventDefault();
+        if(!groom.value.trim() || !bride.value.trim()){status.textContent='اكتب الاسمين أولًا'; return;}
+        const link=currentUrl(false);
+        try{
+          await navigator.clipboard.writeText(link);
+          status.textContent='تم نسخ رابط الضيوف';
+          manual.hidden=true;
+        }catch(e){
+          status.textContent='انسخ رابط الضيوف من هنا';
+          manual.value=link;
+          manual.hidden=false;
+          manual.select();
+        }
+      });
+    }
+    let openTimer,resetTimer;
+    function fold(){
+      clearTimeout(openTimer);
+      clearTimeout(resetTimer);
+      front.classList.add('resetting');
+      front.classList.remove('opening');
+      requestAnimationFrame(()=>requestAnimationFrame(()=>front.classList.remove('resetting')));
+    }
+    opener.addEventListener('click',ev=>{
+      ev.preventDefault();
+      if(front.classList.contains('opening'))return;
+      front.classList.add('opening');
+      openTimer=setTimeout(()=>{
+        invitation.focus({preventScroll:true});
+        invitation.scrollIntoView({behavior:reduced.matches?'instant':'smooth',block:'start'});
+        resetTimer=setTimeout(fold,1100);
+      },reduced.matches?0:1280);
+    });
+    window.addEventListener('pagehide',fold);
+    if ('IntersectionObserver' in window && !reduced.matches) {
+      const observer = new IntersectionObserver(([entry]) => {
+        if (entry.intersectionRatio < .12) return;
+        invitation.classList.add('visible');
+        observer.disconnect();
+      }, {threshold: .12});
+      observer.observe(invitation);
+    }
+  </script>
+</body>
+</html>
